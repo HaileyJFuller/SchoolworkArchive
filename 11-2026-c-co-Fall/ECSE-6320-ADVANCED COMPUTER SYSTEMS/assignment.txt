@@ -1,0 +1,6 @@
+All Attached please see all the project-description documents for this course.
+	•	Class-wide projects: due 10/16
+	•	Track A/B project: due 12/11
+	•	Students enrolled in ECSE 6320 must choose Track B.
+All projects are individual-based. Please upload all required materials to your own GitHub repository, including code, scripts, data, plots, and documentation specified in the project descriptions. AI tools may be used, but you are responsible for validating and understanding all submitted work. Please review the documents carefully and start early. 
+	Clarification: All the projects in Class-wide projects must be done by everyone; For Track A and B, you pick one. Those enrolled in 6320 must pick Track B; For those enrolled in 4320: if you pick Track A, you must do all the projects in Track A.
